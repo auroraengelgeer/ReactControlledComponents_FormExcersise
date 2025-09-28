@@ -41,6 +41,8 @@ function App() {
                 <label htmlFor="message">Opmerkingen: </label><br/>
                 <textarea
                     id="message"
+                    rows="5"
+                    cols="40"
                     name="Message"
                     placeholder="Wat vond je van het recept?"
                     value={messageValue}
