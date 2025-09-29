@@ -17,8 +17,8 @@ function App() {
 
     return (<>
         <form onSubmit={handleSubmit}>
-            <div className="form-group">
-                <h2>Gegevens</h2>
+            <fieldset>
+                <legend>Gegevens</legend>
                 <label htmlFor="name">Naam: </label><br/>
                 <input
                     type="text"
@@ -35,9 +35,9 @@ function App() {
                     max={100}
                     value={ageValue}
                     onChange={(e) => setAgeValue(e.target.value)}/>
-            </div>
-            <div className="form-group">
-                <h2> Jouw review</h2>
+            </fieldset>
+            <fieldset>
+                <legend>Jouw review</legend>
                 <label htmlFor="message">Opmerkingen: </label><br/>
                 <textarea
                     id="message"
@@ -58,7 +58,7 @@ function App() {
                 <input
                     type="submit"
                     value="Versturen"/>
-            </div>
+            </fieldset>
         </form>
     </>);
 }
